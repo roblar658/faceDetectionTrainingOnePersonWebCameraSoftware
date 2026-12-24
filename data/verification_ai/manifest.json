@@ -1,0 +1,29 @@
+{
+  "policy": "ai_verification_only",
+  "files": {
+    "gemini_verify_01_skandinavisk_rett_frem.jpg": {
+      "source": "ai_generated_gemini",
+      "allow_in_training": false,
+      "sha256": "6027734cb4d0ee4d41e9e336cf2105bd44b64b5a23554824a98f02a2aca70e81",
+      "added_at": "2026-12-24T17:01:28"
+    },
+    "gemini_verify_02_mann_skra_varmt_lys.jpg": {
+      "source": "ai_generated_gemini",
+      "allow_in_training": false,
+      "sha256": "c72338929cf41bf067ec9957878985e35797efb2bb634e7bd26f7201230b04ac",
+      "added_at": "2026-12-24T17:01:28"
+    },
+    "gemini_verify_03_ostasiatisk_sidelys.jpg": {
+      "source": "ai_generated_gemini",
+      "allow_in_training": false,
+      "sha256": "35079a2d96198d5c8a45d76c9ce9821b33e43c6f75ec95a1fcc566c70d180840",
+      "added_at": "2026-12-24T17:01:28"
+    },
+    "gemini_verify_04_kvinne_kort_har_mykt_lys.jpg": {
+      "source": "ai_generated_gemini",
+      "allow_in_training": false,
+      "sha256": "cb271a8d4be972edf804d0f38b67cee8af236b435157e331403da97819b0f2b2",
+      "added_at": "2026-12-24T17:01:28"
+    }
+  }
+}

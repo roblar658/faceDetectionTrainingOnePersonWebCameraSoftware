@@ -1,0 +1,5967 @@
+{
+  "policy": "single_person_webcam_only",
+  "images": {
+    "person1_20261224_180701_740.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:10",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            205,
+            140,
+            397,
+            374
+          ],
+          "score": 0.734,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 96%",
+            "Øyekant 73%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            247,
+            219,
+            295,
+            253
+          ],
+          "score": 0.767,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 74%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            339,
+            202,
+            387,
+            236
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            274,
+            228,
+            316,
+            275
+          ],
+          "score": 0.832,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 38%",
+            "Nesetipp/bor 70%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            191,
+            203,
+            231,
+            277
+          ],
+          "score": 0.78,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 37%",
+            "Ørekontur 91%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180704_381.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:10",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            176,
+            145,
+            380,
+            372
+          ],
+          "score": 0.726,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 100%",
+            "Øyekant 59%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            206,
+            222,
+            257,
+            255
+          ],
+          "score": 0.693,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 61%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            318,
+            218,
+            369,
+            251
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            243,
+            236,
+            288,
+            282
+          ],
+          "score": 0.66,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 49%",
+            "Nesetipp/bor 43%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            162,
+            228,
+            202,
+            298
+          ],
+          "score": 0.566,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 32%",
+            "Ørekontur 54%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180706_766.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:10",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            219,
+            132,
+            395,
+            382
+          ],
+          "score": 0.589,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 32%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            232,
+            232,
+            276,
+            268
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            300,
+            230,
+            344,
+            266
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            269,
+            248,
+            308,
+            312
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            205,
+            243,
+            243,
+            325
+          ],
+          "score": 0.738,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 29%",
+            "Ørekontur 99%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            371,
+            243,
+            409,
+            325
+          ],
+          "score": 0.807,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 38%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180708_170.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            181,
+            144,
+            379,
+            385
+          ],
+          "score": 0.807,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 96%",
+            "Øyekant 91%"
+          ],
+          "edited": true
+        },
+        {
+          "label": "oye",
+          "box": [
+            242,
+            221,
+            291,
+            256
+          ],
+          "score": 0.852,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 89%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            328,
+            216,
+            378,
+            251
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            267,
+            236,
+            311,
+            285
+          ],
+          "score": 0.645,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 45%",
+            "Nesetipp/bor 41%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            175,
+            233,
+            217,
+            309
+          ],
+          "score": 0.794,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 30%",
+            "Ørekontur 100%"
+          ],
+          "edited": true
+        }
+      ]
+    },
+    "person1_20261224_180708_887.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            168,
+            138,
+            374,
+            376
+          ],
+          "score": 0.782,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 100%",
+            "Øyekant 82%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            202,
+            225,
+            254,
+            259
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            312,
+            223,
+            363,
+            257
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            276,
+            240,
+            322,
+            288
+          ],
+          "score": 0.611,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 77%",
+            "Nesetipp/bor 36%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            154,
+            231,
+            194,
+            305
+          ],
+          "score": 0.644,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 31%",
+            "Ørekontur 74%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180709_774.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            152,
+            147,
+            362,
+            376
+          ],
+          "score": 0.799,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 26%",
+            "Øyepar 100%",
+            "Øyekant 85%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            183,
+            226,
+            235,
+            260
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 99%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            299,
+            226,
+            351,
+            260
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            256,
+            243,
+            302,
+            289
+          ],
+          "score": 0.624,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 72%",
+            "Nesetipp/bor 38%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            138,
+            233,
+            178,
+            305
+          ],
+          "score": 0.537,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 23%",
+            "Ørekontur 63%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180712_299.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            215,
+            144,
+            399,
+            361
+          ],
+          "score": 0.479,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 23%",
+            "Øyepar 35%",
+            "Øyekant 54%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            221,
+            179,
+            267,
+            210
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            330,
+            179,
+            376,
+            210
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            296,
+            208,
+            337,
+            277
+          ],
+          "score": 0.723,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 26%",
+            "Nesetipp/bor 53%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            201,
+            203,
+            241,
+            275
+          ],
+          "score": 0.837,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 93%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180714_102.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": []
+    },
+    "person1_20261224_180714_859.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            226,
+            91,
+            426,
+            367
+          ],
+          "score": 0.509,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 17%",
+            "Øyekant 87%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            232,
+            135,
+            282,
+            175
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 98%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            351,
+            135,
+            401,
+            175
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 98%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            314,
+            172,
+            358,
+            260
+          ],
+          "score": 0.792,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 47%",
+            "Nesetipp/bor 64%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            210,
+            158,
+            254,
+            248
+          ],
+          "score": 0.727,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 36%",
+            "Ørekontur 81%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180715_857.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            245,
+            126,
+            413,
+            376
+          ],
+          "score": 0.649,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 51%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            256,
+            213,
+            298,
+            249
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 90%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            320,
+            208,
+            362,
+            245
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 90%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            286,
+            229,
+            323,
+            284
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            225,
+            203,
+            261,
+            285
+          ],
+          "score": 0.757,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 28%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            390,
+            219,
+            426,
+            301
+          ],
+          "score": 0.754,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 29%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180716_524.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:11",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            252,
+            143,
+            410,
+            374
+          ],
+          "score": 0.64,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 50%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            267,
+            219,
+            306,
+            253
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 53%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            323,
+            213,
+            362,
+            246
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 53%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            297,
+            234,
+            332,
+            299
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            240,
+            217,
+            274,
+            293
+          ],
+          "score": 0.924,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 50%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            388,
+            231,
+            422,
+            307
+          ],
+          "score": 0.822,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 37%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180717_186.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            241,
+            129,
+            407,
+            376
+          ],
+          "score": 0.63,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 47%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            250,
+            217,
+            291,
+            253
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 87%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            317,
+            213,
+            359,
+            248
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 87%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            285,
+            233,
+            322,
+            309
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            228,
+            233,
+            264,
+            315
+          ],
+          "score": 0.864,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 47%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            384,
+            233,
+            420,
+            315
+          ],
+          "score": 0.848,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 42%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180717_393.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            237,
+            122,
+            409,
+            377
+          ],
+          "score": 0.618,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 42%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            250,
+            211,
+            293,
+            247
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 90%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            316,
+            206,
+            359,
+            243
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 90%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            283,
+            227,
+            320,
+            287
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            223,
+            218,
+            261,
+            302
+          ],
+          "score": 0.816,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 42%",
+            "Ørekontur 92%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            385,
+            218,
+            423,
+            302
+          ],
+          "score": 0.771,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 31%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180717_601.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            229,
+            118,
+            409,
+            385
+          ],
+          "score": 0.588,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 33%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            246,
+            223,
+            291,
+            261
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            315,
+            220,
+            360,
+            259
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            282,
+            240,
+            322,
+            303
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            214,
+            216,
+            254,
+            304
+          ],
+          "score": 0.81,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 40%",
+            "Ørekontur 98%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            384,
+            232,
+            424,
+            320
+          ],
+          "score": 0.846,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180717_846.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            231,
+            127,
+            411,
+            374
+          ],
+          "score": 0.556,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 22%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            246,
+            226,
+            291,
+            262
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 86%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            317,
+            226,
+            362,
+            262
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 86%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            282,
+            244,
+            322,
+            320
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            216,
+            230,
+            256,
+            312
+          ],
+          "score": 0.682,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 26%",
+            "Ørekontur 89%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            386,
+            244,
+            426,
+            326
+          ],
+          "score": 0.819,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 40%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180718_046.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            243,
+            127,
+            413,
+            372
+          ],
+          "score": 0.563,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 50%",
+            "Øyepar 9%",
+            "Øyekant 98%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            259,
+            225,
+            301,
+            261
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 96%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            330,
+            225,
+            372,
+            261
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 96%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            299,
+            243,
+            336,
+            319
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 78%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            230,
+            230,
+            266,
+            310
+          ],
+          "score": 0.717,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 33%",
+            "Ørekontur 82%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            390,
+            237,
+            426,
+            317
+          ],
+          "score": 0.881,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 50%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180718_254.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            251,
+            131,
+            423,
+            378
+          ],
+          "score": 0.652,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 100%",
+            "Øyepar 17%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            280,
+            230,
+            323,
+            266
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            351,
+            230,
+            394,
+            266
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            320,
+            248,
+            358,
+            320
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            237,
+            232,
+            275,
+            314
+          ],
+          "score": 0.849,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 45%",
+            "Ørekontur 96%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            399,
+            232,
+            437,
+            314
+          ],
+          "score": 0.872,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 49%",
+            "Ørekontur 97%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180718_476.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:12",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            253,
+            128,
+            433,
+            383
+          ],
+          "score": 0.634,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 65%",
+            "Øyepar 23%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            292,
+            228,
+            337,
+            265
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            362,
+            230,
+            407,
+            267
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            329,
+            246,
+            368,
+            321
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            238,
+            238,
+            278,
+            322
+          ],
+          "score": 0.755,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 35%",
+            "Ørekontur 91%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            408,
+            230,
+            448,
+            314
+          ],
+          "score": 0.813,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 39%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180718_662.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            255,
+            131,
+            435,
+            389
+          ],
+          "score": 0.645,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 62%",
+            "Øyepar 28%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            296,
+            227,
+            341,
+            265
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 79%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            364,
+            234,
+            409,
+            272
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 79%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            331,
+            248,
+            370,
+            319
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            240,
+            238,
+            280,
+            322
+          ],
+          "score": 0.803,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 42%",
+            "Ørekontur 89%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            410,
+            230,
+            450,
+            314
+          ],
+          "score": 0.818,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 39%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180718_900.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            251,
+            128,
+            423,
+            383
+          ],
+          "score": 0.622,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 42%",
+            "Øyepar 29%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            271,
+            228,
+            314,
+            265
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 85%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            337,
+            230,
+            380,
+            267
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 85%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            306,
+            246,
+            343,
+            312
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 90%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            237,
+            226,
+            275,
+            310
+          ],
+          "score": 0.798,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 43%",
+            "Ørekontur 85%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            399,
+            226,
+            437,
+            310
+          ],
+          "score": 0.85,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180719_107.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            249,
+            128,
+            419,
+            383
+          ],
+          "score": 0.581,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 32%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            263,
+            228,
+            306,
+            265
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 93%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            330,
+            230,
+            373,
+            267
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 93%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            298,
+            246,
+            335,
+            312
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            236,
+            226,
+            272,
+            310
+          ],
+          "score": 0.851,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 50%",
+            "Ørekontur 85%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            396,
+            242,
+            432,
+            326
+          ],
+          "score": 0.855,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180719_333.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            233,
+            128,
+            415,
+            383
+          ],
+          "score": 0.594,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 34%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            244,
+            230,
+            290,
+            267
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            311,
+            228,
+            356,
+            265
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            277,
+            246,
+            317,
+            312
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            218,
+            242,
+            258,
+            326
+          ],
+          "score": 0.695,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 31%",
+            "Ørekontur 82%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            390,
+            242,
+            430,
+            326
+          ],
+          "score": 0.787,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 36%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180719_708.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            210,
+            124,
+            406,
+            395
+          ],
+          "score": 0.811,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 94%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            271,
+            211,
+            320,
+            250
+          ],
+          "score": 0.834,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 86%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            347,
+            196,
+            396,
+            236
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            291,
+            223,
+            334,
+            278
+          ],
+          "score": 0.79,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 39%",
+            "Nesetipp/bor 64%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            195,
+            196,
+            237,
+            280
+          ],
+          "score": 0.803,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 32%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180719_916.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            194,
+            130,
+            402,
+            414
+          ],
+          "score": 0.832,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            244,
+            244,
+            296,
+            285
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 96%",
+            "Par-samsvar 78%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            339,
+            221,
+            391,
+            262
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 78%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            310,
+            254,
+            356,
+            311
+          ],
+          "score": 0.599,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 65%",
+            "Nesetipp/bor 34%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            177,
+            223,
+            223,
+            313
+          ],
+          "score": 0.596,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 32%",
+            "Ørekontur 62%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            373,
+            241,
+            419,
+            331
+          ],
+          "score": 0.694,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 23%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180720_146.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:13",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            192,
+            129,
+            400,
+            410
+          ],
+          "score": 0.859,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 18%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            233,
+            242,
+            285,
+            282
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            337,
+            217,
+            389,
+            257
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 65%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            299,
+            249,
+            345,
+            306
+          ],
+          "score": 0.64,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 68%",
+            "Nesetipp/bor 40%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            175,
+            223,
+            221,
+            309
+          ],
+          "score": 0.654,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 40%",
+            "Ørekontur 62%"
+          ]
+        }
+      ]
+    },
+    "person1_20261224_180720_364.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            194,
+            118,
+            400,
+            408
+          ],
+          "score": 0.864,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 14%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            200,
+            164,
+            252,
+            206
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 73%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            295,
+            164,
+            346,
+            206
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 73%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            240,
+            203,
+            285,
+            270
+          ],
+          "score": 0.955,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 38%",
+            "Nesetipp/bor 89%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            170,
+            184,
+            214,
+            280
+          ],
+          "score": 0.704,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 25%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p01_20261224_183840_028.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            215,
+            38,
+            389,
+            291
+          ],
+          "score": 0.641,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 82%",
+            "Øyepar 39%",
+            "Øyekant 75%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            233,
+            78,
+            277,
+            115
+          ],
+          "score": 0.887,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 62%",
+            "Par-samsvar 85%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            336,
+            78,
+            380,
+            115
+          ],
+          "score": 0.927,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 69%",
+            "Par-samsvar 85%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            301,
+            113,
+            339,
+            193
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 31%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            194,
+            99,
+            232,
+            181
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 67%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            365,
+            107,
+            403,
+            189
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 95%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p01_20261224_184611_722.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            223,
+            102,
+            385,
+            340
+          ],
+          "score": 0.656,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 45%",
+            "Øyepar 37%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            243,
+            195,
+            284,
+            230
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            306,
+            197,
+            346,
+            232
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            276,
+            212,
+            312,
+            273
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            210,
+            194,
+            246,
+            272
+          ],
+          "score": 0.876,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 48%",
+            "Ørekontur 98%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            362,
+            194,
+            398,
+            272
+          ],
+          "score": 0.901,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 47%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p01_20261224_185244_237.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            196,
+            45,
+            342,
+            236
+          ],
+          "score": 0.511,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 4%",
+            "Øyepar 4%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            226,
+            122,
+            263,
+            149
+          ],
+          "score": 0.694,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 61%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            290,
+            122,
+            327,
+            149
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            265,
+            135,
+            297,
+            198
+          ],
+          "score": 0.919,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 84%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            184,
+            139,
+            216,
+            201
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 55%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p02_20261224_184626_045.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            262,
+            105,
+            404,
+            313
+          ],
+          "score": 0.654,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 26%",
+            "Øyepar 40%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            277,
+            188,
+            312,
+            219
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            330,
+            186,
+            366,
+            217
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            307,
+            202,
+            338,
+            251
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            251,
+            183,
+            281,
+            251
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 63%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            385,
+            195,
+            415,
+            263
+          ],
+          "score": 0.919,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 53%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p02_20261224_185247_721.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:14",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            206,
+            99,
+            358,
+            259
+          ],
+          "score": 0.573,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 56%",
+            "Øyekant 65%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            227,
+            125,
+            265,
+            148
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 68%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            312,
+            125,
+            350,
+            148
+          ],
+          "score": 0.923,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 75%",
+            "Par-samsvar 68%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            287,
+            146,
+            321,
+            194
+          ],
+          "score": 0.752,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 41%",
+            "Nesetipp/bor 58%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            196,
+            141,
+            226,
+            193
+          ],
+          "score": 0.905,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 46%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            338,
+            141,
+            368,
+            193
+          ],
+          "score": 0.861,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 46%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p03_20261224_184646_614.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            240,
+            105,
+            398,
+            336
+          ],
+          "score": 0.838,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            280,
+            183,
+            319,
+            217
+          ],
+          "score": 0.933,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 16%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            350,
+            183,
+            390,
+            217
+          ],
+          "score": 0.933,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 16%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            316,
+            200,
+            351,
+            246
+          ],
+          "score": 0.662,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 51%",
+            "Nesetipp/bor 44%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            228,
+            190,
+            262,
+            262
+          ],
+          "score": 0.793,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 71%",
+            "Ørekontur 65%"
+          ]
+        }
+      ]
+    },
+    "person1_p03_20261224_185253_663.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            260,
+            116,
+            404,
+            298
+          ],
+          "score": 0.59,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 78%",
+            "Øyekant 66%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            294,
+            179,
+            330,
+            206
+          ],
+          "score": 0.669,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 56%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            360,
+            168,
+            396,
+            194
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            313,
+            188,
+            345,
+            226
+          ],
+          "score": 0.766,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 43%",
+            "Nesetipp/bor 60%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            248,
+            170,
+            280,
+            228
+          ],
+          "score": 0.944,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 59%",
+            "Ørekontur 96%"
+          ]
+        }
+      ]
+    },
+    "person1_p04_20261224_184649_323.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            246,
+            107,
+            398,
+            336
+          ],
+          "score": 0.83,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            294,
+            186,
+            332,
+            220
+          ],
+          "score": 0.976,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 36%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            352,
+            184,
+            390,
+            218
+          ],
+          "score": 0.976,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 36%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            327,
+            201,
+            361,
+            247
+          ],
+          "score": 0.683,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 68%",
+            "Nesetipp/bor 47%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            235,
+            185,
+            267,
+            255
+          ],
+          "score": 0.881,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 85%",
+            "Ørekontur 77%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            384,
+            192,
+            416,
+            262
+          ],
+          "score": 0.776,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 29%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p04_20261224_185256_369.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            248,
+            121,
+            398,
+            312
+          ],
+          "score": 0.724,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 85%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            282,
+            184,
+            320,
+            212
+          ],
+          "score": 0.754,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 72%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            353,
+            175,
+            390,
+            203
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            303,
+            194,
+            336,
+            235
+          ],
+          "score": 0.763,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 49%",
+            "Nesetipp/bor 59%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            236,
+            187,
+            268,
+            249
+          ],
+          "score": 0.849,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 49%",
+            "Ørekontur 89%"
+          ]
+        }
+      ]
+    },
+    "person1_p05_20261224_184658_452.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            226,
+            135,
+            368,
+            314
+          ],
+          "score": 0.727,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 87%",
+            "Øyekant 72%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            230,
+            197,
+            266,
+            223
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            296,
+            197,
+            331,
+            223
+          ],
+          "score": 0.81,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 82%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            258,
+            210,
+            289,
+            246
+          ],
+          "score": 0.634,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 70%",
+            "Nesetipp/bor 39%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            349,
+            192,
+            379,
+            248
+          ],
+          "score": 0.789,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 39%",
+            "Ørekontur 96%"
+          ]
+        }
+      ]
+    },
+    "person1_p05_20261224_185454_539.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            232,
+            107,
+            384,
+            319
+          ],
+          "score": 0.661,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 46%",
+            "Øyepar 39%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            270,
+            186,
+            308,
+            217
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 78%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            327,
+            192,
+            365,
+            223
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 78%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            302,
+            205,
+            336,
+            258
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            221,
+            199,
+            253,
+            269
+          ],
+          "score": 0.811,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 35%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            363,
+            187,
+            395,
+            257
+          ],
+          "score": 0.911,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 51%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p06_20261224_184704_919.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:15",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            244,
+            125,
+            388,
+            321
+          ],
+          "score": 0.715,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 74%",
+            "Øyekant 94%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            289,
+            204,
+            325,
+            232
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 43%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            342,
+            204,
+            378,
+            232
+          ],
+          "score": 0.946,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 89%",
+            "Par-samsvar 43%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            317,
+            218,
+            348,
+            271
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            232,
+            216,
+            264,
+            280
+          ],
+          "score": 0.911,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 49%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p06_20261224_185458_751.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": []
+    },
+    "person1_p07_20261224_184723_676.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            212,
+            74,
+            348,
+            273
+          ],
+          "score": 0.74,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 100%",
+            "Øyepar 41%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            235,
+            150,
+            269,
+            179
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            286,
+            147,
+            320,
+            175
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            262,
+            163,
+            292,
+            210
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            201,
+            156,
+            231,
+            222
+          ],
+          "score": 0.846,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 39%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            329,
+            156,
+            359,
+            222
+          ],
+          "score": 0.897,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 48%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p07_20261224_185515_952.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            230,
+            119,
+            368,
+            315
+          ],
+          "score": 0.702,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 100%",
+            "Øyepar 30%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            254,
+            196,
+            289,
+            224
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 89%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            308,
+            198,
+            342,
+            226
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 89%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            282,
+            212,
+            313,
+            257
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            219,
+            199,
+            249,
+            263
+          ],
+          "score": 0.833,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 37%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            349,
+            199,
+            379,
+            263
+          ],
+          "score": 0.915,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 49%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p08_20261224_184726_814.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            238,
+            190,
+            370,
+            374
+          ],
+          "score": 0.571,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 69%",
+            "Øyepar 1%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            267,
+            264,
+            300,
+            290
+          ],
+          "score": 0.958,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 73%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            312,
+            264,
+            345,
+            290
+          ],
+          "score": 0.98,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 77%",
+            "Par-samsvar 88%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            291,
+            277,
+            320,
+            314
+          ],
+          "score": 0.761,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 55%",
+            "Nesetipp/bor 59%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            228,
+            258,
+            256,
+            314
+          ],
+          "score": 0.825,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 40%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            352,
+            258,
+            380,
+            314
+          ],
+          "score": 0.872,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 41%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p08_20261224_185521_862.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            200,
+            90,
+            412,
+            248
+          ],
+          "score": 0.846,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 70%",
+            "Øyepar 100%",
+            "Øyekant 79%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            240,
+            138,
+            293,
+            161
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 63%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            335,
+            139,
+            388,
+            162
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 63%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            289,
+            151,
+            336,
+            182
+          ],
+          "score": 0.922,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 60%",
+            "Nesetipp/bor 84%"
+          ]
+        }
+      ]
+    },
+    "person1_p09_20261224_184741_341.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            208,
+            19,
+            424,
+            316
+          ],
+          "score": 0.562,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 88%",
+            "Øyepar 6%",
+            "Øyekant 80%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            228,
+            138,
+            282,
+            181
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            327,
+            138,
+            381,
+            181
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            283,
+            160,
+            331,
+            257
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            394,
+            164,
+            442,
+            262
+          ],
+          "score": 0.857,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 48%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p09_20261224_185527_188.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:16",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            187,
+            50,
+            445,
+            232
+          ],
+          "score": 0.972,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 100%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            241,
+            87,
+            305,
+            114
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 82%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            346,
+            94,
+            410,
+            120
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 82%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            323,
+            104,
+            379,
+            145
+          ],
+          "score": 0.571,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 85%",
+            "Nesetipp/bor 29%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            419,
+            86,
+            455,
+            146
+          ],
+          "score": 0.781,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 34%",
+            "Ørekontur 95%"
+          ]
+        }
+      ]
+    },
+    "person1_p10_20261224_184745_641.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            267,
+            161,
+            377,
+            324
+          ],
+          "score": 0.706,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 67%",
+            "Øyepar 47%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            284,
+            220,
+            312,
+            244
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            324,
+            220,
+            352,
+            244
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 91%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            305,
+            232,
+            330,
+            268
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            258,
+            226,
+            282,
+            280
+          ],
+          "score": 0.89,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 48%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            362,
+            226,
+            386,
+            280
+          ],
+          "score": 0.887,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p10_20261224_185534_609.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            242,
+            136,
+            376,
+            324
+          ],
+          "score": 0.715,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 100%",
+            "Øyepar 33%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            270,
+            210,
+            303,
+            237
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            317,
+            210,
+            351,
+            237
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 92%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            297,
+            223,
+            327,
+            268
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            232,
+            218,
+            260,
+            280
+          ],
+          "score": 0.841,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 38%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            358,
+            206,
+            386,
+            268
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 55%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p11_20261224_184751_396.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            228,
+            132,
+            368,
+            331
+          ],
+          "score": 0.844,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 1%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            257,
+            203,
+            292,
+            232
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 88%",
+            "Par-samsvar 74%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            326,
+            196,
+            361,
+            225
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 74%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            299,
+            214,
+            329,
+            286
+          ],
+          "score": 0.65,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 38%",
+            "Nesetipp/bor 42%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            217,
+            208,
+            247,
+            274
+          ],
+          "score": 0.773,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 41%",
+            "Ørekontur 90%"
+          ]
+        }
+      ]
+    },
+    "person1_p11_20261224_185638_969.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            216,
+            13,
+            412,
+            277
+          ],
+          "score": 0.817,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 98%",
+            "Øyekant 94%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            222,
+            55,
+            271,
+            93
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 50%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            336,
+            55,
+            385,
+            93
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 50%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            284,
+            91,
+            327,
+            151
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 41%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            193,
+            73,
+            235,
+            159
+          ],
+          "score": 0.833,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 38%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            393,
+            73,
+            435,
+            159
+          ],
+          "score": 0.789,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 46%",
+            "Ørekontur 80%"
+          ]
+        }
+      ]
+    },
+    "person1_p12_20261224_184754_601.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            272,
+            114,
+            408,
+            315
+          ],
+          "score": 0.795,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 92%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            276,
+            182,
+            310,
+            211
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            337,
+            187,
+            371,
+            217
+          ],
+          "score": 0.896,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 0%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            297,
+            200,
+            327,
+            240
+          ],
+          "score": 0.599,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 58%",
+            "Nesetipp/bor 34%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            256,
+            190,
+            286,
+            254
+          ],
+          "score": 0.747,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 23%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            389,
+            178,
+            419,
+            242
+          ],
+          "score": 0.862,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 54%",
+            "Ørekontur 84%"
+          ]
+        }
+      ]
+    },
+    "person1_p12_20261224_185642_944.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": []
+    },
+    "person1_p13_20261224_185645_583.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:17",
+      "boxes": []
+    },
+    "person1_p14_20261224_185224_722.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            279,
+            129,
+            395,
+            256
+          ],
+          "score": 0.548,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 64%",
+            "Øyekant 54%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            295,
+            149,
+            324,
+            168
+          ],
+          "score": 0.972,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 34%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            360,
+            149,
+            389,
+            168
+          ],
+          "score": 0.603,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 31%",
+            "Par-samsvar 34%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            334,
+            166,
+            359,
+            195
+          ],
+          "score": 0.625,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 34%",
+            "Nesetipp/bor 38%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            261,
+            157,
+            285,
+            199
+          ],
+          "score": 0.881,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 42%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            384,
+            149,
+            408,
+            191
+          ],
+          "score": 0.948,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 92%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p14_20261224_185812_103.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            276,
+            111,
+            404,
+            274
+          ],
+          "score": 0.586,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 42%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            289,
+            173,
+            321,
+            197
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 95%",
+            "Par-samsvar 83%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            333,
+            170,
+            365,
+            194
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 83%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            313,
+            184,
+            341,
+            228
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 91%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            266,
+            182,
+            294,
+            236
+          ],
+          "score": 0.736,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 29%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            386,
+            182,
+            414,
+            236
+          ],
+          "score": 0.736,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 34%",
+            "Ørekontur 91%"
+          ]
+        }
+      ]
+    },
+    "person1_p15_20261224_185227_354.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            226,
+            124,
+            380,
+            310
+          ],
+          "score": 0.563,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 32%",
+            "Øyekant 87%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            273,
+            199,
+            311,
+            226
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 96%",
+            "Par-samsvar 67%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            330,
+            199,
+            369,
+            226
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 67%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            304,
+            212,
+            338,
+            273
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            214,
+            216,
+            248,
+            276
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 59%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            365,
+            216,
+            399,
+            276
+          ],
+          "score": 0.833,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 39%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p15_20261224_190054_287.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            225,
+            117,
+            407,
+            360
+          ],
+          "score": 0.681,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 70%",
+            "Øyekant 85%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            244,
+            156,
+            289,
+            191
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 75%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            329,
+            156,
+            375,
+            191
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 75%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            269,
+            189,
+            309,
+            261
+          ],
+          "score": 0.862,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 29%",
+            "Nesetipp/bor 75%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            210,
+            174,
+            250,
+            254
+          ],
+          "score": 0.76,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 35%",
+            "Ørekontur 88%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            382,
+            181,
+            422,
+            261
+          ],
+          "score": 0.826,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 54%",
+            "Ørekontur 79%"
+          ]
+        }
+      ]
+    },
+    "person1_p16_20261224_185233_056.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            227,
+            125,
+            391,
+            271
+          ],
+          "score": 0.588,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 83%",
+            "Øyekant 37%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            265,
+            148,
+            306,
+            169
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 80%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            341,
+            148,
+            382,
+            169
+          ],
+          "score": 0.971,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 79%",
+            "Par-samsvar 80%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            301,
+            168,
+            337,
+            209
+          ],
+          "score": 0.83,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 47%",
+            "Nesetipp/bor 70%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            219,
+            162,
+            245,
+            210
+          ],
+          "score": 0.96,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 54%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            373,
+            154,
+            399,
+            202
+          ],
+          "score": 0.899,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 47%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p16_20261224_190057_473.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            229,
+            101,
+            391,
+            315
+          ],
+          "score": 0.635,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 70%",
+            "Øyepar 21%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            254,
+            187,
+            295,
+            218
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 95%",
+            "Par-samsvar 80%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            315,
+            187,
+            356,
+            218
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 80%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            289,
+            202,
+            324,
+            265
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            216,
+            189,
+            252,
+            259
+          ],
+          "score": 0.784,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 37%",
+            "Ørekontur 92%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            368,
+            195,
+            404,
+            265
+          ],
+          "score": 0.94,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 60%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p17_20261224_185235_740.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:18",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            212,
+            125,
+            360,
+            269
+          ],
+          "score": 0.693,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 82%",
+            "Øyekant 81%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            237,
+            148,
+            274,
+            169
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 84%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            315,
+            148,
+            352,
+            169
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 90%",
+            "Par-samsvar 84%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            293,
+            167,
+            325,
+            213
+          ],
+          "score": 0.774,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 41%",
+            "Nesetipp/bor 61%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            192,
+            164,
+            218,
+            212
+          ],
+          "score": 0.911,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 47%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            343,
+            164,
+            369,
+            212
+          ],
+          "score": 0.865,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 46%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p17_20261224_190100_136.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:19",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            225,
+            111,
+            397,
+            288
+          ],
+          "score": 0.626,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 0%",
+            "Øyepar 87%",
+            "Øyekant 44%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            230,
+            139,
+            273,
+            165
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 77%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            329,
+            139,
+            372,
+            165
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 77%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            296,
+            163,
+            334,
+            216
+          ],
+          "score": 0.836,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 31%",
+            "Nesetipp/bor 71%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            214,
+            157,
+            246,
+            215
+          ],
+          "score": 0.882,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 44%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p18_20261224_185239_146.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:19",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            164,
+            124,
+            300,
+            261
+          ],
+          "score": 0.493,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 22%",
+            "Øyepar 30%",
+            "Øyekant 59%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            181,
+            146,
+            215,
+            166
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            259,
+            146,
+            293,
+            166
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 98%",
+            "Par-samsvar 95%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            235,
+            164,
+            265,
+            208
+          ],
+          "score": 0.752,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 43%",
+            "Nesetipp/bor 58%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            156,
+            154,
+            180,
+            198
+          ],
+          "score": 0.838,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 36%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            284,
+            162,
+            308,
+            206
+          ],
+          "score": 0.815,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 38%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p18_20261224_190109_584.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "captured_at": "2026-12-24T18:49:19",
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            159,
+            113,
+            327,
+            342
+          ],
+          "score": 0.849,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 15%",
+            "Øyepar 100%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            196,
+            199,
+            238,
+            232
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 72%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            274,
+            184,
+            316,
+            218
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 72%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            237,
+            209,
+            274,
+            255
+          ],
+          "score": 0.652,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 50%",
+            "Nesetipp/bor 42%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            146,
+            185,
+            182,
+            257
+          ],
+          "score": 0.824,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 40%",
+            "Ørekontur 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            304,
+            199,
+            340,
+            271
+          ],
+          "score": 0.714,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 22%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p01_20261224_195125_986.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "pose": "1. Rett frem – nøytralt",
+      "captured_at": "2026-12-24T19:51:26",
+      "sha256": "77ce048698c82771da069ee0f537ea1a4936cba535069009d74fe5b9a99598fb",
+      "quality": {
+        "brightness": 108.1,
+        "contrast": 47.2,
+        "sharpness": 151.4
+      },
+      "pose_verification": {
+        "pose_index": 1,
+        "pose_title": "1. Rett frem – nøytralt",
+        "verified": true,
+        "passed_checks": 4,
+        "total_checks": 4,
+        "calibrated": false,
+        "cx": 0.377,
+        "cy": 0.539,
+        "head_scale": 0.508,
+        "yaw_deg": -7.0,
+        "pitch_deg": 31.7,
+        "roll_deg": -27.7,
+        "face_brightness": 137.8,
+        "lr_light_asym": 0.012,
+        "tpl_corr": 0.0
+      },
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            90,
+            107,
+            360,
+            383
+          ],
+          "score": 0.767,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 3%",
+            "Øyepar 81%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            127,
+            203,
+            194,
+            243
+          ],
+          "score": 0.971,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 34%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            222,
+            215,
+            290,
+            255
+          ],
+          "score": 0.971,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 34%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            176,
+            230,
+            235,
+            328
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            73,
+            221,
+            123,
+            311
+          ],
+          "score": 0.804,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 42%",
+            "Ørekontur 86%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            327,
+            221,
+            377,
+            311
+          ],
+          "score": 0.772,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 34%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    },
+    "person1_p02_20261224_195922_322.jpg": {
+      "source": "webcam_single_person",
+      "allow_in_training": true,
+      "pose": "2. Rett frem – lite smil",
+      "captured_at": "2026-12-24T19:59:22",
+      "sha256": "9aaa014d721944a0f25ee95087efdff8b45c217fbe6ab38bc014743285bbb4a7",
+      "quality": {
+        "brightness": 93.6,
+        "contrast": 47.0,
+        "sharpness": 158.7
+      },
+      "pose_verification": {
+        "pose_index": 2,
+        "pose_title": "2. Rett frem – lite smil",
+        "verified": true,
+        "passed_checks": 8,
+        "total_checks": 8,
+        "calibrated": true,
+        "cx": 0.487,
+        "cy": 0.306,
+        "head_scale": 0.496,
+        "yaw_deg": -6.3,
+        "pitch_deg": -13.1,
+        "roll_deg": 14.9,
+        "face_brightness": 119.8,
+        "lr_light_asym": -0.008,
+        "tpl_corr": 0.629
+      },
+      "boxes": [
+        {
+          "label": "fjes",
+          "box": [
+            223,
+            0,
+            403,
+            263
+          ],
+          "score": 0.699,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Symmetri 84%",
+            "Øyepar 36%",
+            "Øyekant 100%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            246,
+            105,
+            290,
+            144
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 82%"
+          ]
+        },
+        {
+          "label": "oye",
+          "box": [
+            317,
+            105,
+            362,
+            144
+          ],
+          "score": 0.99,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Øyekontrast 100%",
+            "Par-samsvar 82%"
+          ]
+        },
+        {
+          "label": "nese",
+          "box": [
+            284,
+            124,
+            323,
+            196
+          ],
+          "score": 0.956,
+          "auto": true,
+          "side": null,
+          "reasons": [
+            "Neserygg 100%",
+            "Nesetipp/bor 100%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            208,
+            105,
+            248,
+            191
+          ],
+          "score": 0.85,
+          "auto": true,
+          "side": "left",
+          "reasons": [
+            "Hud-samsvar 47%",
+            "Ørekontur 89%"
+          ]
+        },
+        {
+          "label": "ore",
+          "box": [
+            378,
+            121,
+            418,
+            207
+          ],
+          "score": 0.914,
+          "auto": true,
+          "side": "right",
+          "reasons": [
+            "Hud-samsvar 52%",
+            "Ørekontur 100%"
+          ]
+        }
+      ]
+    }
+  }
+}
