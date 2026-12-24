@@ -2,7 +2,19 @@
 
 En ryddig og brukervennlig Python 3-applikasjon i Tkinter som bruker webkamera til å lære gjenkjenning av **fjes**, **øyne**, **nese** og **øre** fra **kun én person** – **helt uten manuell annotering**, med innebygd forhåndskunnskap om anatomiske egenskaper, sanntids hode-veiledning, kontrastoptimalisering og 4 medfølgende AI-genererte verifiseringsbilder fra Gemini (teknisk låst mot trening).
 
+NB! litt ustabil.
+
 ---
+
+## Bilder
+
+<img width="892" height="552" alt="image" src="https://github.com/user-attachments/assets/b32b1e4d-fa59-4e4d-a022-0fa8dcc59c20" />
+
+<img width="889" height="518" alt="image" src="https://github.com/user-attachments/assets/f9cd4531-c615-49a4-b3ae-34a2c049d78f" />
+<img width="883" height="528" alt="image" src="https://github.com/user-attachments/assets/a71e484a-6641-47d6-97fa-49c1625db3b6" />
+<img width="884" height="553" alt="image" src="https://github.com/user-attachments/assets/bf3d12b9-f8b7-468c-a34c-b7bb4602d0d2" />
+
+<img width="893" height="551" alt="image" src="https://github.com/user-attachments/assets/10376f81-d012-4526-87e0-2fec828e842d" />
 
 ## Installasjon og oppstart
 
