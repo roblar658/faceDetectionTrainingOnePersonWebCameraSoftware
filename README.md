@@ -6,13 +6,10 @@ En ryddig og brukervennlig Python 3-applikasjon i Tkinter som bruker webkamera t
 
 ## Bilder
 
-<img width="892" height="552" alt="image" src="https://github.com/user-attachments/assets/b32b1e4d-fa59-4e4d-a022-0fa8dcc59c20" />
-
-<img width="889" height="518" alt="image" src="https://github.com/user-attachments/assets/f9cd4531-c615-49a4-b3ae-34a2c049d78f" />
-<img width="883" height="528" alt="image" src="https://github.com/user-attachments/assets/a71e484a-6641-47d6-97fa-49c1625db3b6" />
-<img width="884" height="553" alt="image" src="https://github.com/user-attachments/assets/bf3d12b9-f8b7-468c-a34c-b7bb4602d0d2" />
-
-<img width="893" height="551" alt="image" src="https://github.com/user-attachments/assets/10376f81-d012-4526-87e0-2fec828e842d" />
+<img width="933" height="528" alt="image" src="https://github.com/user-attachments/assets/f109faa0-43b1-43f2-9ab6-00bd6858ef3a" />
+<img width="959" height="555" alt="image" src="https://github.com/user-attachments/assets/e377b3ac-e9a9-4586-bdec-5c0727b56aaf" />
+<img width="959" height="558" alt="image" src="https://github.com/user-attachments/assets/2a9b11d6-8b7a-4c94-9135-f8bc494c5513" />
+<img width="959" height="551" alt="image" src="https://github.com/user-attachments/assets/22515bfc-b40e-4538-8db5-a6ad04ceb263" />
 
 ## Installasjon og oppstart
 
