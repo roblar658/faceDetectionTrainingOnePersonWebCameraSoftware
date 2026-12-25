@@ -157,18 +157,23 @@ class AnnotationBoxCleaner:
             return BoxCleanResult(image=bgr.copy(), had_burned_boxes=False)
 
         # --- C. Utvid masken til svarte dobbeltkonturer og JPEG-ringer rett inntil strekene ---
+        # Skaler morfologi etter bildestørrelse slik at små bilder (f.eks. 320x240) ikke over-utvides!
+        small_img = min(h, w) < 420
+        k_near = (5, 5) if small_img else (9, 9)
+        k_final = (3, 3) if small_img else (5, 5)
         raw_overlay = cv2.bitwise_or(
             cv2.dilate(box_mask, cv2.getStructuringElement(cv2.MORPH_RECT, (3, 3))),
             pill_mask,
         )
-        near_outline = cv2.dilate(raw_overlay, cv2.getStructuringElement(cv2.MORPH_RECT, (9, 9)))
+        near_outline = cv2.dilate(raw_overlay, cv2.getStructuringElement(cv2.MORPH_RECT, k_near))
         dark_outline = ((V < 90) & (near_outline > 0)).astype(np.uint8) * 255
 
         full_mask = cv2.bitwise_or(raw_overlay, dark_outline)
-        full_mask = cv2.dilate(full_mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+        full_mask = cv2.dilate(full_mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, k_final))
 
         mask_pct = 100.0 * float(np.mean(full_mask > 0))
-        if mask_pct < 0.20 or mask_pct > 28.0:
+        max_pct = 34.0 if (small_img and n_unique_pills >= 2) else 28.0
+        if mask_pct < 0.20 or mask_pct > max_pct:
             return BoxCleanResult(
                 image=bgr.copy(),
                 had_burned_boxes=False,

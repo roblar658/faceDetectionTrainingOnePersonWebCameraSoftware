@@ -1,8 +1,6 @@
-# Ansikts- og Delsdetektor (1 Person -> Generalisering) – v8 (Menneskelig anatomigaranti 2 øyne / 1 nese / 2 ører + trent på dine egne opptak)
+# Ansikts- og Delsdetektor (1 Person -> Generalisering) – v12 (Rotasjons-stratifisert trening 0°/20°/45°/75°/opp/ned, nærmeste-fallback & 95,5 % generaliserings-F1)
 
-En ryddig og brukervennlig Python 3-applikasjon i Tkinter som bruker webkamera til å lære gjenkjenning av **fjes**, **øyne**, **nese** og **øre** fra **kun én person** – **helt uten manuell annotering**, med innebygd forhåndskunnskap om anatomiske egenskaper, sanntids hode-veiledning, kontrastoptimalisering og 4 medfølgende AI-genererte verifiseringsbilder fra Gemini (teknisk låst mot trening).
-
-NB! litt ustabil.
+En ryddig og brukervennlig Python 3-applikasjon i Tkinter som bruker webkamera til å lære gjenkjenning av **fjes**, **øyne**, **nese** og **øre** fra **kun én person** – **helt uten manuell annotering**, med innebygd forhåndskunnskap om anatomiske egenskaper, sanntids hode-veiledning, rotasjons-stratifisert flervinkel-trening med automatisk nærmeste-stratum fallback, kontrastoptimalisering og 4 medfølgende AI-genererte verifiseringsbilder fra Gemini (teknisk låst mot trening).
 
 ---
 
@@ -27,7 +25,39 @@ På Windows kan du også dobbeltklikke på `run_windows.bat`.
 
 ---
 
-## Nytt i v8: Hard menneskelig anatomigaranti (maks 2 øyne, 1 nese, 2 ører) & kalibrert på dine ekte opptak
+## Nytt i v12: Rotasjons-stratifisert trening (0° / ±20° / ±45° / ±75° / opp / ned), nærmeste-fallback & profilsikker Auto-Anatomi
+
+- **Rotasjons-stratifisering i 9 nivåer med nærmeste-fallback (`src/pose_strata.py`, `src/detector.py`)**:
+  - Deler treningsbilder og sanntidsprediksjoner inn etter faktisk rotasjonsgrad: **Rett frem (`0–15°`)**, **Venstre/Høyre lett (`15–35°`)**, **Venstre/Høyre halvprofil (`35–60°`)**, **Venstre/Høyre full profil (`60–90°`)**, samt **Ser opp (`+pitch`)** og **Ser ned (`−pitch`)**.
+  - **Eksakt horisontal speil-utveksling per rotasjonsgrad**: `V20° <-> H20°`, `V45° <-> H45°` og `V75° <-> H75°` dobler treningsgrunnlaget uten å blande ulike vinkelgrader.
+  - **Automatisk nærmeste-stratum fallback (`find_nearest_stratum`)**: Hvis et rotasjonsstratum har **0 treningsbilder** (f.eks. mangler 75°-profil eller opp/ned), arver modellen automatisk vektene og de romlige priorene fra det **nærmeste trente rotasjonsnivået** målt i grader (f.eks. `V75° -> V45° -> V20° -> 0°`, eller eksakt speilet partner).
+  - Stratifisert bilde-gruppert kryssvalidering (0 datalekkasje), balansert vekting for sjeldne vinkler, hierarkiske pose-eksperter regularisert mot global basismodell (`||w_s - w_base||²`), og live visning av rotasjonsgrad + estimert `yaw`-vinkel i grader.
+- **Profilsikker Auto-Anatomi & 1-øyes Pictorial Structure (`src/anatomy_priors.py`, `src/detector.py`)**:
+  - Krominansbasert profilretning (skiller mørkt akromatisk bakhodehår fra varm skyggelagt hud i sidelys) forhindrer at øre/bakhode merkes som øye, at glatt kinn merkes som nese, eller at utstikkende profilnese merkes som øre.
+  - På sterke 60–90° sideprofiler ankrer det synlige øyet både profilnesen (strengt foran øyet) og det eksponerte øret (bak i hodeboksen) – **16/16** testede sideprofiler treffer rent på alle synlige deler.
+- **62-kanals Dual Scharr-FHOG + naturlige proporsjoner (`src/features.py`, `src/config.py`)**: Utvider signert 12-bins Scharr-HOG med 6 usignerte orienteringskanaler (0–180°), 4 celle-energikanaler og 4 lokale luminanskanaler – med naturlig `64×80` Fjes-ratio og `30×48` Øre-ratio.
+- **Vektet boks-fusjon (WBF-NMS) & felles 6×6-pyramide (`src/detector.py`)**: Sub-celle boks-fusjon, lokal multi-aspekt ansiktsraffinering, Platt-kalibrering i ren `float32`-BLAS og felles 6×6 FHOG-pyramide på tvers av alle ansiktsdeler.
+- **Verifisert generalisering (0 AI-bilder i trening, 13/13 enhetstester OK)**: Løfter prediksjons-F1 på de 4 usette Gemini-portrettene fra **30,4 % til 95,5 %** (`Fjes` 100 %, `Øye` 100 %, `Nese` 100 %, `Øre` 83,3 %) og fra **30,4 % til 90,3 % F1** på tvers av 20 lys-/kontrast-stresstester (`Fjes` 100 %, `Øye` 96,2 %, `Nese` 95,0 %, `Øre` 72,4 %).
+
+## Tidligere i v10: Auto-Anatomi og Gemini-verifisering
+
+- **Signert Scharr-HOG (12 bins, 0–360°) + 4 lokale luminans-kontrastkanaler (`src/features.py`)**: Erstatter grov usignert 9-bins HOG (36 dim/blokk) med polaritetsbevarende 52-kanals blokker som skiller øvre vs. nedre øyelokk, venstre vs. høyre neserygg og C-formen på ører.
+- **Finere 6×6-celler for ansiktsdeler (`src/config.py`)**: Øker detaljoppløsningen for `Øye` (48×30), `Nese` (36×42) og `Øre` (36×48) fra ~432–540 til ~1 456–1 820 trekk per del med eksakt horisontal vektspeiling for venstre/høyre øre.
+- **Adaptivt øyebånd i Auto-Anatomi (`src/anatomy_priors.py`)**: Skanner tre vertikale øyebånd (`18–43 %`, `25–50 %`, `33–58 %`) med CLAHE-støtte i dempet lys – løfter automatisk oppdaging til **95,2 % (59/62 bilder)** samtidig som hender fortsatt avvises hardt.
+- **Renere Hard Negative Mining (`IoU < 0.10`) + kosinus-LR-avtrapping (`src/detector.py`)**: Hindrer at halve øyne/neser feilmerkes som negative og løfter balansert nøyaktighet over **90 % på samtlige 4 klasser** (`Fjes`, `Øye`, `Nese`, `Øre`) – fremdeles med **0 AI-bilder i trening**.
+
+## Støyfjerning (NLM/EPF), Scharr + Otsu-Canny & Eksplisitt Form-matching (`src/shape_edge_engine.py`)
+
+- **Støyfjerning bedre enn Rudin–Osher–Fatemi (ROF TV)**: Erstatter enkel utglatting / TV-trappetrinnseffekt (staircasing) med **Non-Local Means (NLM)** på luminans (patch-basert selvlikhet som bevarer buede øyelokk, iris og nesebor skarpt) og **Edge-Preserving Domain Transform Recursive Filter** på fargebilder.
+- **Kantdeteksjon bedre enn ren Otsu**: Beregner rotasjonsinvariante **Scharr-gradienter** med eksakte kantnormaler `(nx, ny)`, kalibrerer hysteresetersklene automatisk med **Otsu på Scharr-magnituden**, og kjører **L2-Canny** + euklidsk distansetransform.
+- **Eksplisitt geometrisk form-sjekk (Oriented Chamfer + polaritet)**:
+  - **Antatt hodeform**: Menneskelig egg-/oval-kontur (bredere ved tinning, 13 % smalere mot hake) som raffinerer hodeboksen og avviser bokhyller, vegger og hender.
+  - **Antatt øyeform**: Mandelformet åpning (øvre + nedre øyelokkbue med riktig gradientpolaritet) + sirkulær mørk iris/pupill mot lysere øyehjørner og kinn (skiller ekte øyne fra øyenbryn).
+  - **Antatt neseform**: Konvergerende neserygg-kanter + lys sentral rygg + buet nesetipp + to symmetriske nesebor rett under øyelinjen.
+  - **Antatt øreform**: C-formet ytterbue (helix) + concha-kontrast + hudkontinuitet langs hodeovalen.
+- **Ny diagnostikkvisning i Fane 2**: Huk av **Kant/Form (NLM + Scharr/Otsu)** for å se de støyfrie Scharr/Otsu-Canny-kantene og den tilpassede egg-ovalen direkte på bildene dine.
+
+## Hard menneskelig anatomigaranti (maks 2 øyne, 1 nese, 2 ører) & kalibrert på dine ekte opptak
 
 - **Garanterte menneskelige antallsgrenser per ansikt (`enforce_human_anatomy_limits`)**: Auto-detektering og live-deteksjon filtrerer alltid fjes først (null del-lekkasje mellom overlappende fjes-bokser) og håndhever alltid **maks 2 øyne (1 venstre + 1 høyre)**, **maks 1 nese** (under øyelinjen) og **maks 2 ører (1 venstre + 1 høyre)** per fjes – selv når streng anatomisjekk er slått av.
 - **Forbedret Auto-Anatomi på skrå vinkler & sidelys**: Kalibrert mot dine 62 ekte webkamerabilder (økt auto-oppdaging fra 66 % til ~94 % samtidig som hender fortsatt avvises hardt).

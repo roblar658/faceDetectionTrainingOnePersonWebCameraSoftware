@@ -12,11 +12,12 @@ import cv2
 import numpy as np
 
 from src.anatomy_priors import AnatomicalPriorEngine, enforce_human_anatomy_limits
+from src.shape_edge_engine import compute_scharr_otsu_canny, make_shape_edge_preview, match_head_shape, score_eye_almond_shape, score_nose_geometry_shape
 from src.box_cleaner import AnnotationBoxCleaner
 from src.dataset_guard import DatasetGuard, TrainingDataPolicyError
 from src.detector import SinglePersonFaceDetector, TrainingConfig
 from src.evaluation import evaluate_predictions, run_contrast_stress_test
-from src.features import extract_patch_hog, flip_hog_weights_horizontally
+from src.features import BLOCK_CHANNELS, extract_patch_hog, flip_hog_weights_horizontally
 from src.pose_guidance import HeadPoseVerifier, POSE_SPECS, draw_pose_guidance_overlay
 from src.preprocessing import ContrastSettings, analyze_image_quality, apply_contrast_pipeline
 from src.ui.widgets import compute_moved_box, compute_resized_box, find_best_box_at_point, sync_ear_sides
@@ -134,13 +135,13 @@ class TestFaceDetectorPipeline(unittest.TestCase):
 
     def test_hog_horizontal_weight_flip_symmetry(self) -> None:
         rng = np.random.default_rng(123)
-        patch = rng.integers(0, 255, size=(48, 32), dtype=np.uint8)
+        patch = rng.integers(0, 255, size=(48, 30), dtype=np.uint8)
         patch = cv2.GaussianBlur(patch, (5, 5), 1.0)
-        w = rng.normal(0.0, 1.0, size=(5 * 3 * 36,)).astype(np.float32)
+        w = rng.normal(0.0, 1.0, size=(7 * 4 * BLOCK_CHANNELS,)).astype(np.float32)
 
-        f_orig = extract_patch_hog(patch, (32, 48), cell_size=8)
-        f_flip = extract_patch_hog(cv2.flip(patch, 1), (32, 48), cell_size=8)
-        w_flip = flip_hog_weights_horizontally(w, (32, 48), cell_size=8)
+        f_orig = extract_patch_hog(patch, (30, 48), cell_size=6)
+        f_flip = extract_patch_hog(cv2.flip(patch, 1), (30, 48), cell_size=6)
+        w_flip = flip_hog_weights_horizontally(w, (30, 48), cell_size=6)
 
         self.assertAlmostEqual(float(np.dot(w, f_orig)), float(np.dot(w_flip, f_flip)), delta=0.15)
 
@@ -594,6 +595,138 @@ class TestFaceDetectorPipeline(unittest.TestCase):
         self.assertEqual({e["side"] for e in ears}, {"left", "right"})
         self.assertNotEqual(ears[0]["box"], [174, 88, 202, 106])
         self.assertNotEqual(ears[1]["box"], [174, 88, 202, 106])
+
+
+
+    def test_nlm_scharr_otsu_and_explicit_shape_matching(self) -> None:
+        """Verifiserer NLM-støyfjerning, Scharr+Otsu-Canny og form-matching mot hode-, øye- og neseform."""
+        img, gt_boxes = _make_synthetic_person(seed=909, skin_val=175, bg_val=75, face_scale=1.0)
+        rng = np.random.default_rng(909)
+        noisy = np.clip(img.astype(np.int16) + rng.normal(0, 11.0, size=img.shape), 0, 255).astype(np.uint8)
+        gray_noisy = cv2.cvtColor(noisy, cv2.COLOR_BGR2GRAY)
+
+        # 1. NLM skal dempe støy i flate bakgrunnsområder samtidig som Otsu-kalibrert Canny bevarer hodekantene
+        em = compute_scharr_otsu_canny(gray_noisy, use_nlm=True, nlm_strength=8.0)
+        self.assertLess(float(np.std(em.gray_denoised[5:45, 5:45])), float(np.std(gray_noisy[5:45, 5:45])))
+        self.assertGreater(em.otsu_threshold, 10.0)
+        self.assertGreater(int(np.count_nonzero(em.edges)), 150)
+
+        # 2. Antatt hodeform (egg-oval): ekte hodeboks må skåre klart høyere enn en flat bakgrunnsboks
+        face_box = gt_boxes[0]["box"]
+        sc_head, met_head = match_head_shape(em, face_box)
+        sc_bg, _ = match_head_shape(em, [10, 10, 95, 120])
+        self.assertGreater(sc_head, 0.50, f"Hode-oval score for lav: {sc_head} ({met_head})")
+        self.assertGreater(sc_head, sc_bg + 0.20)
+
+        # 3. Antatt øyeform (mandelbue + iris) og neseform (rygg + tipp + nesebor) i kanonisk ansikt
+        fx1, fy1, fx2, fy2 = face_box
+        f_roi = cv2.cvtColor(cv2.resize(noisy[fy1:fy2, fx1:fx2], (96, 112), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+        f_maps = compute_scharr_otsu_canny(f_roi, use_nlm=True, nlm_strength=7.5)
+        cheek_ref = float(np.percentile(f_maps.gray_denoised[54:74, 16:80], 68))
+
+        eye_box = [b["box"] for b in gt_boxes if b["label"] == "oye"][0]
+        eu = (0.5 * (eye_box[0] + eye_box[2]) - fx1) / float(fx2 - fx1)
+        ev = (0.5 * (eye_box[1] + eye_box[3]) - fy1) / float(fy2 - fy1)
+        sc_eye_true, _ = score_eye_almond_shape(f_maps, eu * 96.0, ev * 112.0, 24.0, 16.0, cheek_ref)
+        sc_eye_cheek, _ = score_eye_almond_shape(f_maps, 26.0, 72.0, 24.0, 16.0, cheek_ref)
+        self.assertGreater(sc_eye_true, sc_eye_cheek + 0.15)
+
+        nose_box = [b["box"] for b in gt_boxes if b["label"] == "nese"][0]
+        nu = (0.5 * (nose_box[0] + nose_box[2]) - fx1) / float(fx2 - fx1)
+        ny1 = ((nose_box[1] - fy1) / float(fy2 - fy1)) * 112.0
+        ny2 = ((nose_box[3] - fy1) / float(fy2 - fy1)) * 112.0
+        sc_nose_true, _ = score_nose_geometry_shape(f_maps, nu * 96.0, ny1, ny2, 22.0, cheek_ref)
+        self.assertGreater(sc_nose_true, 0.30)
+
+        # 4. Diagnostikk-forhåndsvisning tegnes rent med samme dimensjon
+        vis = make_shape_edge_preview(noisy, boxes=gt_boxes)
+        self.assertEqual(vis.shape, noisy.shape)
+
+    def test_stratified_pose_training_and_pose_inference(self) -> None:
+        """Verifiserer rotasjons-stratifisert trening (0°/20°/45°/75°/opp/ned), speiling og nærmeste-fallback."""
+        from src.pose_strata import POSE_STRATA, find_nearest_stratum, infer_pose_stratum, is_right_yaw_stratum
+
+        # Lag et syntetisk 1-person-treningssett med frontal, 20°-vridning, opp og ned (bevisst 0 bilder i 45°/75° for å teste nærmeste-fallback!)
+        pose_defs = [
+            ("p01_frontal_a", 0, 0),
+            ("p01_frontal_b", 0, 0),
+            ("p03_left_a", -12, 0),
+            ("p03_left_b", -14, 0),
+            ("p05_right_a", 12, 0),
+            ("p05_right_b", 14, 0),
+            ("p07_up_a", 0, -11),
+            ("p07_up_b", 0, -10),
+            ("p08_down_a", 0, 11),
+            ("p08_down_b", 0, 10),
+        ]
+        for idx, (tag, fx_sh, fy_sh) in enumerate(pose_defs):
+            img, boxes = _make_synthetic_person(
+                seed=600 + idx,
+                skin_val=172 - (idx % 3) * 6,
+                bg_val=72 + (idx % 4) * 5,
+                feature_shift_x=fx_sh,
+                feature_shift_y=fy_sh,
+            )
+            p = self.train_dir / f"person1_{tag}.jpg"
+            cv2.imwrite(str(p), img)
+            self.guard.register_train_image(p, pose_label=tag)
+            self.guard.set_train_boxes(p.name, boxes)
+
+            st_meta, _ = infer_pose_stratum(filename=p.name, boxes=boxes)
+            self.assertIn(st_meta, POSE_STRATA)
+
+        det = SinglePersonFaceDetector()
+        cfg = TrainingConfig(
+            strong_augmentation=False,
+            use_clahe=True,
+            hard_negative_mining=False,
+            stratified_pose_training=True,
+            auto_tune_reg=False,
+            augments_per_box=6,
+            negatives_per_image=16,
+        )
+        meta = det.train_from_guard(self.guard, config=cfg)
+        self.assertTrue(meta["stratified_pose_training"])
+        counts = meta["pose_strata_counts"]
+        self.assertGreaterEqual(counts["frontal"], 2)
+        self.assertGreaterEqual(counts["look_up"], 2)
+        self.assertGreaterEqual(counts["look_down"], 2)
+        self.assertGreaterEqual(counts["yaw_left_20"] + counts["yaw_left_45"], 2)
+        self.assertGreaterEqual(counts["yaw_right_20"] + counts["yaw_right_45"], 2)
+
+        # Verifiser nærmeste-fallback: tomme 75°-strata skal automatisk arve nærmeste trente rotasjonsgrad!
+        self.assertEqual(counts["yaw_left_75"], 0)
+        self.assertIn("yaw_left_75", meta["pose_strata_fallback"])
+        fb_l75 = meta["pose_strata_fallback"]["yaw_left_75"]
+        self.assertIn(fb_l75["source"], ("yaw_left_45", "yaw_left_20"))
+        res_l75 = det.resolve_pose_stratum("yaw_left_75", cls_name="fjes")
+        self.assertIsNotNone(res_l75)
+        self.assertEqual(res_l75[0], fb_l75["source"])
+
+        # Verifiser ren nærmeste-søkelogikk på tynt sett (kun frontal + V20°)
+        self.assertEqual(find_nearest_stratum("yaw_right_75", ["frontal", "yaw_left_20"], allow_mirror=True)[:2], ("yaw_left_20", True))
+        self.assertEqual(find_nearest_stratum("look_up", ["frontal", "yaw_left_20"], allow_mirror=True)[:2], ("frontal", False))
+
+        # Lagre og last inn igjen – pose-eksperter, priorer og fallback-tabell må overleve serialisering!
+        model_path = self.tmp / "stratified_model.npz"
+        det.save(model_path)
+        det2 = SinglePersonFaceDetector()
+        det2.load(model_path)
+        self.assertEqual(set(det2.trained_pose_strata()), set(det.trained_pose_strata()))
+        self.assertIn("look_up", det2.pose_spatial_priors)
+        self.assertIn("look_down", det2.pose_spatial_priors)
+        self.assertIn("yaw_left_75", det2.pose_strata_fallback)
+
+        # Test prediksjon på høyre-vridd ansikt (skal velge høyre rotasjons-stratum og positiv yaw_deg)
+        img_right, _ = _make_synthetic_person(seed=699, skin_val=135, bg_val=180, feature_shift_x=13)
+        preds_r = det2.detect(img_right, face_threshold=0.45, part_threshold=0.42, strict_anatomy=False)
+        faces_r = [d for d in preds_r if d["label"] == "fjes"]
+        self.assertEqual(len(faces_r), 1)
+        self.assertTrue(
+            is_right_yaw_stratum(str(faces_r[0].get("pose_stratum"))),
+            f"Forventet høyre rotasjons-stratum, fikk {faces_r[0].get('pose_stratum')}",
+        )
+        self.assertGreater(float(faces_r[0].get("yaw_deg", 0.0)), 8.0)
 
 
 if __name__ == "__main__":

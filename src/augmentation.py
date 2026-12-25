@@ -1,4 +1,4 @@
-"""Identitetsbrytende dataaugmentering for 1-person -> mange-personer generalisering."""
+"""Identitets- og bakgrunnsbrytende dataaugmentering for 1-person -> mange-personer generalisering."""
 
 from __future__ import annotations
 
@@ -23,21 +23,48 @@ def _crop_with_padding(img: np.ndarray, x1: int, y1: int, x2: int, y2: int) -> n
     return img[y1:y2, x1:x2]
 
 
-def _photometric_jitter(gray: np.ndarray, rng: np.random.Generator, strong: bool = True) -> np.ndarray:
+def _randomize_outer_background(gray_f: np.ndarray, rng: np.random.Generator) -> np.ndarray:
+    """Varierer lysstyrken/kontrasten i ytterkantene utenfor ansiktsovalen for å bryte bakgrunns-memorering."""
+    ph, pw = gray_f.shape[:2]
+    if ph < 20 or pw < 20:
+        return gray_f
+    yy, xx = np.mgrid[0:ph, 0:pw].astype(np.float32)
+    nx = (xx - 0.5 * pw) / max(1.0, 0.44 * pw)
+    ny = (yy - 0.5 * ph) / max(1.0, 0.46 * ph)
+    r2 = nx * nx + ny * ny
+    # Myk maske: 0 inni ansiktsovalen, glir opp mot 1 i hjørnene / bakgrunnen
+    outer = np.clip((r2 - 0.85) / 0.55, 0.0, 1.0)
+    bg_target = float(rng.uniform(25.0, 235.0))
+    blend = float(rng.uniform(0.35, 0.80)) * outer
+    return gray_f * (1.0 - blend) + bg_target * blend
+
+
+def _photometric_jitter(
+    gray: np.ndarray,
+    rng: np.random.Generator,
+    strong: bool = True,
+    border_bg_jitter: bool = False,
+) -> np.ndarray:
     out = gray.astype(np.float32)
-    g_lo, g_hi = (0.55, 1.85) if strong else (0.75, 1.35)
+
+    # Bred gamma simulerer alt fra svært lys til mørk hudtone og sterkt/dempet lys
+    g_lo, g_hi = (0.45, 2.15) if strong else (0.72, 1.40)
     gamma = float(rng.uniform(g_lo, g_hi))
     out = np.power(np.clip(out / 255.0, 0.0, 1.0), gamma) * 255.0
 
-    c_lo, c_hi = (0.65, 1.45) if strong else (0.80, 1.25)
+    # Inkluderer lav-kontrast-eksempler (0.50x) for robusthet i dårlig belysning
+    c_lo, c_hi = (0.52, 1.48) if strong else (0.78, 1.26)
     alpha = float(rng.uniform(c_lo, c_hi))
-    beta = float(rng.uniform(-22.0, 22.0))
+    beta = float(rng.uniform(-24.0, 24.0))
     out = (out - 127.5) * alpha + 127.5 + beta
 
-    if rng.random() < 0.50:
+    if border_bg_jitter and rng.random() < 0.42:
+        out = _randomize_outer_background(out, rng)
+
+    if rng.random() < 0.55:
         ph, pw = out.shape[:2]
         angle = float(rng.uniform(0, 2 * np.pi))
-        strength = float(rng.uniform(0.15, 0.42 if strong else 0.25))
+        strength = float(rng.uniform(0.15, 0.45 if strong else 0.25))
         yy, xx = np.mgrid[0:ph, 0:pw].astype(np.float32)
         xx = (xx / max(1, pw - 1)) - 0.5
         yy = (yy / max(1, ph - 1)) - 0.5
@@ -45,11 +72,10 @@ def _photometric_jitter(gray: np.ndarray, rng: np.random.Generator, strong: bool
         out = out * ramp
 
     r = rng.random()
-    if r < 0.22:
-        k = int(rng.choice([3, 5]))
-        out = cv2.GaussianBlur(out, (k, k), 0)
-    elif r < 0.45:
-        sigma = float(rng.uniform(2.0, 8.0))
+    if r < 0.20:
+        out = cv2.GaussianBlur(out, (3, 3), 0)
+    elif r < 0.42:
+        sigma = float(rng.uniform(1.5, 5.5))
         out = out + rng.normal(0.0, sigma, size=out.shape).astype(np.float32)
 
     return np.clip(out, 0, 255).astype(np.uint8)
@@ -69,6 +95,7 @@ def generate_positive_patches(
     allow_hflip: bool = True,
     force_flip: bool = False,
     strong: bool = True,
+    border_bg_jitter: bool = False,
 ) -> List[np.ndarray]:
     """Genererer original + augmenterte positive utsnitt rundt (x1, y1, x2, y2)."""
     x1, y1, x2, y2 = box
@@ -85,10 +112,11 @@ def generate_positive_patches(
     if allow_hflip and not force_flip:
         patches.append(cv2.flip(base, 1))
 
-    aspect_lim = 0.16 if strong else 0.09
-    scale_lim = 0.11 if strong else 0.06
-    shift_lim = 0.06 if strong else 0.04
-    rot_lim = 12.0 if strong else 7.0
+    # Stram posisjons-jitter (<= 3.5%) holder respons-toppen skarp for presis lokalisering!
+    aspect_lim = 0.14 if strong else 0.08
+    scale_lim = 0.09 if strong else 0.05
+    shift_lim = 0.035 if strong else 0.025
+    rot_lim = 11.0 if strong else 6.0
 
     for _ in range(max(0, n_augments)):
         scale_w = float(rng.uniform(1.0 - scale_lim, 1.0 + scale_lim)) * float(
@@ -113,11 +141,11 @@ def generate_positive_patches(
         elif allow_hflip and rng.random() < 0.5:
             crop = cv2.flip(crop, 1)
 
-        if rng.random() < 0.65:
+        if rng.random() < 0.62:
             angle = float(rng.uniform(-rot_lim, rot_lim))
             crop = _rotate_patch(crop, angle)
 
-        crop = _photometric_jitter(crop, rng, strong=strong)
+        crop = _photometric_jitter(crop, rng, strong=strong, border_bg_jitter=border_bg_jitter)
         patches.append(crop)
 
     return patches

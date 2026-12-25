@@ -20,9 +20,9 @@ CLASS_META = {
     "fjes": {
         "label": "Fjes",
         "shortcut": "1",
-        "canonical_size": (64, 64),   # (width, height) i piksler
+        "canonical_size": (64, 80),   # (width, height) i piksler – naturlig hodeproporsjon 1:1.25 (7x9 blokker)
         "cell_size": 8,
-        "min_size": (48, 48),
+        "min_size": (44, 54),
         "default_threshold": 0.55,
         "max_per_face": 1,
         "symmetric_flip": True,
@@ -31,8 +31,8 @@ CLASS_META = {
     "oye": {
         "label": "Øye",
         "shortcut": "2",
-        "canonical_size": (48, 32),   # bredere enn høyt
-        "cell_size": 8,
+        "canonical_size": (48, 30),   # bredere enn høyt (7x4 blokker ved 6x6 celler)
+        "cell_size": 6,
         "min_size": (18, 12),
         "default_threshold": 0.52,
         "max_per_face": 2,
@@ -42,8 +42,8 @@ CLASS_META = {
     "nese": {
         "label": "Nese",
         "shortcut": "3",
-        "canonical_size": (32, 40),   # litt høyere enn bred
-        "cell_size": 8,
+        "canonical_size": (36, 42),   # litt høyere enn bred (5x6 blokker ved 6x6 celler)
+        "cell_size": 6,
         "min_size": (16, 18),
         "default_threshold": 0.52,
         "max_per_face": 1,
@@ -53,9 +53,9 @@ CLASS_META = {
     "ore": {
         "label": "Øre",
         "shortcut": "4",
-        "canonical_size": (32, 48),   # høyere enn bredt
-        "cell_size": 8,
-        "min_size": (14, 20),
+        "canonical_size": (30, 48),   # slankere øreproporsjon 1:1.60 (4x7 blokker ved 6x6 celler)
+        "cell_size": 6,
+        "min_size": (12, 20),
         "default_threshold": 0.50,
         "max_per_face": 2,
         "symmetric_flip": False,      # Venstre og høyre øre speiles kanonisk!

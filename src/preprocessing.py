@@ -54,6 +54,12 @@ def to_normalized_gray(bgr: np.ndarray, use_clahe: bool = True, clahe_clip: floa
         gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
 
     if use_clahe:
+        p2, p98 = np.percentile(gray, [2.0, 98.0])
+        dyn_range = float(p98 - p2)
+        if 14.0 <= dyn_range < 120.0:
+            gray = np.clip((gray.astype(np.float32) - float(p2)) * (180.0 / dyn_range) + 28.0, 0.0, 255.0).astype(
+                np.uint8
+            )
         clahe = cv2.createCLAHE(clipLimit=max(0.5, float(clahe_clip)), tileGridSize=(8, 8))
         gray = clahe.apply(gray)
     return gray

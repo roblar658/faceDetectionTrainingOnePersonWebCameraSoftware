@@ -26,6 +26,7 @@ import numpy as np
 from PIL import Image, ImageTk
 
 from ..anatomy_priors import AnatomicalPriorEngine
+from ..shape_edge_engine import make_shape_edge_preview
 from ..box_cleaner import AnnotationBoxCleaner
 from ..camera import WebcamManager
 from ..config import (
@@ -111,11 +112,13 @@ class FaceTrainerApp:
         self.train_current_name: Optional[str] = None
         self.train_current_bgr: Optional[np.ndarray] = None
         self.train_clahe_preview_var = tk.BooleanVar(value=True)
+        self.train_edge_shape_preview_var = tk.BooleanVar(value=False)
         self.train_edit_mode_var = tk.StringVar(value="move")
         self.train_draw_class_var = tk.StringVar(value="oye")
         self.train_strong_aug_var = tk.BooleanVar(value=True)
         self.train_clahe_var = tk.BooleanVar(value=True)
         self.train_hnm_var = tk.BooleanVar(value=True)
+        self.train_stratified_var = tk.BooleanVar(value=True)
         self.train_clean_correct_var = tk.BooleanVar(value=True)
         self._training_in_progress = False
 
@@ -418,6 +421,12 @@ class FaceTrainerApp:
         self.train_preview_title.pack(side="left")
         ttk.Checkbutton(
             prev_top,
+            text="Kant/Form (NLM + Scharr/Otsu)",
+            variable=self.train_edge_shape_preview_var,
+            command=self._render_train_preview,
+        ).pack(side="right", padx=(8, 0))
+        ttk.Checkbutton(
+            prev_top,
             text="CLAHE-visning",
             variable=self.train_clahe_preview_var,
             command=self._render_train_preview,
@@ -508,7 +517,12 @@ class FaceTrainerApp:
         f_opts.pack(fill="x", padx=6, pady=(0, 8))
         ttk.Checkbutton(f_opts, text="Sterk identitetsbrytende augmentering", variable=self.train_strong_aug_var).pack(anchor="w", pady=2)
         ttk.Checkbutton(f_opts, text="Auto-CLAHE kontrastnormalisering", variable=self.train_clahe_var).pack(anchor="w", pady=2)
-        ttk.Checkbutton(f_opts, text="Hard Negative Mining (runde 2)", variable=self.train_hnm_var).pack(anchor="w", pady=2)
+        ttk.Checkbutton(f_opts, text="Hard Negative Mining (2 runder)", variable=self.train_hnm_var).pack(anchor="w", pady=2)
+        ttk.Checkbutton(
+            f_opts,
+            text="Rotasjons-stratifisert trening (0° / 20° / 45° / 75° / opp / ned)",
+            variable=self.train_stratified_var,
+        ).pack(anchor="w", pady=2)
         ttk.Checkbutton(
             f_opts,
             text="Rens brente firkanter (bevarer dine flyttede bokser)",
@@ -1255,15 +1269,16 @@ class FaceTrainerApp:
             self._update_train_preview_labels()
             return
 
-        base = (
-            apply_contrast_pipeline(self.train_current_bgr, ContrastSettings(use_clahe=True, clahe_clip=2.6))
-            if self.train_clahe_preview_var.get()
-            else self.train_current_bgr.copy()
-        )
+        meta_cur = self.guard.load_train_annotations().get("images", {}).get(self.train_current_name, {})
+        cur_boxes = meta_cur.get("boxes", [])
         if sync_boxes:
-            meta = self.guard.load_train_annotations().get("images", {}).get(self.train_current_name, {})
-            boxes = meta.get("boxes", [])
-            self.train_preview_canvas.set_image(self.train_current_bgr, boxes=boxes, predictions=[], reset_undo=False)
+            self.train_preview_canvas.set_image(self.train_current_bgr, boxes=cur_boxes, predictions=[], reset_undo=False)
+        if self.train_edge_shape_preview_var.get():
+            base = make_shape_edge_preview(self.train_current_bgr, boxes=self.train_preview_canvas.boxes)
+        elif self.train_clahe_preview_var.get():
+            base = apply_contrast_pipeline(self.train_current_bgr, ContrastSettings(use_clahe=True, clahe_clip=2.6))
+        else:
+            base = self.train_current_bgr.copy()
         self.train_preview_canvas.set_display_image_only(base)
         self._update_train_preview_labels()
 
@@ -1431,6 +1446,7 @@ class FaceTrainerApp:
             strong_augmentation=bool(self.train_strong_aug_var.get()),
             use_clahe=bool(self.train_clahe_var.get()),
             hard_negative_mining=bool(self.train_hnm_var.get()),
+            stratified_pose_training=bool(self.train_stratified_var.get()),
             clean_burned_boxes=bool(self.train_clean_correct_var.get()),
             force_re_discover=False,
         )
@@ -1475,10 +1491,27 @@ class FaceTrainerApp:
                 self._append_train_log(
                     f"  • {lbl:4s}: {info['raw_boxes']} bokser -> {info['pos_samples']} pos / "
                     f"{info['neg_samples']} neg + {info['hard_negatives']} hard-neg | "
-                    f"bal. acc: {info['balanced_acc']}%"
+                    f"CV-acc: {info['balanced_acc']}%"
                 )
             else:
                 self._append_train_log(f"  • {lbl:4s}: Ikke trent")
+        pose_cnts = meta.get("pose_strata_counts") or {}
+        if pose_cnts:
+            from ..pose_strata import POSE_STRATA, POSE_STRATUM_META
+
+            p_parts = [f"{POSE_STRATUM_META[s]['short']}={pose_cnts.get(s, 0)}" for s in POSE_STRATA if pose_cnts.get(s, 0) > 0]
+            if p_parts:
+                self._append_train_log("  • Rotasjonsstrata: " + ", ".join(p_parts))
+            fb_map = meta.get("pose_strata_fallback") or {}
+            if fb_map:
+                fb_parts = [
+                    f"{POSE_STRATUM_META[s]['short']}→{POSE_STRATUM_META[info['source']]['short']}"
+                    + ("(speil)" if info.get("mirrored") else "")
+                    for s, info in fb_map.items()
+                    if s in POSE_STRATUM_META and info.get("source") in POSE_STRATUM_META
+                ]
+                if fb_parts:
+                    self._append_train_log("  • Nærmeste-fallback (0 bilder): " + ", ".join(fb_parts))
 
         self._refresh_all_lists()
         self._update_status_badges()
@@ -1663,11 +1696,18 @@ class FaceTrainerApp:
             "Funnet av modellen (trent kun på 1 person):",
         ]
         counts = {c: [] for c in CLASSES}
+        pose_lines = []
         for d in dets:
             counts[d["label"]].append(int(round(d["score"] * 100)))
+            if d["label"] == "fjes" and d.get("pose_label"):
+                pc = int(round(float(d.get("pose_confidence", 0.0)) * 100))
+                yaw_txt = f", yaw {d['yaw_deg']:+.0f}°" if "yaw_deg" in d else ""
+                fb_txt = f" [nærmeste: {d['pose_fallback_source']}]" if d.get("pose_fallback_source") else ""
+                pose_lines.append(f"  Retning: {d['pose_label']} ({pc}%{yaw_txt}){fb_txt}")
         for c in CLASSES:
             sc = ", ".join(f"{v}%" for v in counts[c]) if counts[c] else "ingen"
             lines.append(f"  {CLASS_META[c]['label']:4s}: {len(counts[c])} ({sc})")
+        lines.extend(pose_lines)
 
         gt_boxes = self.ver_canvas.boxes
         if gt_boxes:
@@ -1940,15 +1980,22 @@ class FaceTrainerApp:
         else:
             cnt = {c: 0 for c in CLASSES}
             anat_line = ""
+            pose_line = ""
             for d in self._live_last_dets:
                 cnt[d["label"]] += 1
-                if d["label"] == "fjes" and "anatomy_metrics" in d:
-                    m = d["anatomy_metrics"]
-                    anat_line = f"\nAnatomisjekk: Sym {m.get('symmetri',0):.0f}% | Øyepar {m.get('oyepar_kontrast',0):.0f}%"
+                if d["label"] == "fjes":
+                    if d.get("pose_label"):
+                        pc = int(round(float(d.get("pose_confidence", 0.0)) * 100))
+                        yaw_txt = f", {d['yaw_deg']:+.0f}°" if "yaw_deg" in d else ""
+                        pose_line = f"\nHoderetning: {d['pose_label']} ({pc}%{yaw_txt})"
+                    if "anatomy_metrics" in d:
+                        m = d["anatomy_metrics"]
+                        anat_line = f"\nAnatomisjekk: Sym {m.get('symmetri',0):.0f}% | Øyepar {m.get('oyepar_kontrast',0):.0f}%"
             self.live_summary_lbl.configure(
                 text=(
                     f"Fjes: {cnt['fjes']}   Øyne: {cnt['oye']}\n"
                     f"Nese: {cnt['nese']}   Ører: {cnt['ore']}"
+                    f"{pose_line}"
                     f"{anat_line}"
                 )
             )
